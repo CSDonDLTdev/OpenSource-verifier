@@ -1,0 +1,35 @@
+{
+  "name": "verifier-app",
+  "version": "1.0.1",
+  "private": true,
+  "description": "CSDonDLT Merkle Anchor — Web Verifier: independently verify a Merkle proof of holdings against the on-chain MerkleRootRegistry root.",
+  "scripts": {
+    "dev": "npm run build && npm start",
+    "build": "node build.mjs",
+    "start": "node dist/server.js",
+    "typecheck": "tsc --noEmit",
+    "test": "jest -i",
+    "gen-sample-proof": "tsx src/scripts/gen-sample-proof.ts"
+  },
+  "dependencies": {
+    "@openzeppelin/merkle-tree": "^1.0.7",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "viem": "^2.21.41"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.14",
+    "@types/node": "^20.14.0",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "jest": "^29.7.0",
+    "jest-junit": "^16.0.0",
+    "ts-jest": "^29.4.12",
+    "tsx": "^4.16.0",
+    "typescript": "^5.5.3",
+    "esbuild": "0.28.2"
+  },
+  "engines": {
+    "node": ">=20.12.0"
+  }
+}

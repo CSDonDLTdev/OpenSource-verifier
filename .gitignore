@@ -1,0 +1,12 @@
+node_modules
+.next
+out
+dist
+*.tsbuildinfo
+next-env.d.ts
+junit.xml
+coverage
+
+.env
+.env.local
+.env*.local
